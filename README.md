@@ -1,4 +1,4 @@
-<h1 align="center">📈 FinBERT Financial News Sentiment Dashboard</h1>
+<h1 align="center"> FinBERT Financial News Sentiment Dashboard</h1>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -11,18 +11,18 @@
  Una herramienta inteligente de análisis cuantitativo y web scraping automátizado para clasificar noticias financieras en tiempo real como <b>Positivas, Negativas o Neutras</b> utilizando el modelo de NLP especializado <strong>ProsusAI/finbert</strong>.
 </p>
 
-## ✨ Características Principales
-- 🕸️ **Scraping en Tiempo Real**: Obtiene continuamente los titulares económicos más frescos utilizando RSS Feeds (por defecto Yahoo Finance).
-- 🧠 **Procesamiento de Lenguaje Natural (NLP)**: Utiliza **FinBERT**, un modelo LLM masivo entrenado en la literatura financiera, para evitar sesgos comunes de modelos genéricos.
-- 📊 **Panel Interactivo (Dashboard)**: Interfaz gráfica limpia, moderna y responsiva.
-- 📉 **Visualización de Tendencias**: Creación automática de gráficos estadísticos (Pastel y Barras) impulsada por Plotly para resumir la percepción del mercado de un vistazo.
+## Características Principales
+-  **Scraping en Tiempo Real**: Obtiene continuamente los titulares económicos más frescos utilizando RSS Feeds (por defecto Yahoo Finance).
+-  **Procesamiento de Lenguaje Natural (NLP)**: Utiliza **FinBERT**, un modelo LLM masivo entrenado en la literatura financiera, para evitar sesgos comunes de modelos genéricos.
+-  **Panel Interactivo (Dashboard)**: Interfaz gráfica limpia, moderna y responsiva.
+-  **Visualización de Tendencias**: Creación automática de gráficos estadísticos (Pastel y Barras) impulsada por Plotly para resumir la percepción del mercado de un vistazo.
 
 ---
 
-## 🚀 Pre-requisitos
-Asegúrate de contar con Python 3.8+ instalado en tu máquina.
+##  Pre-requisitos
+ Python 3.8+ instalado en tu máquina.
 
-## 🛠️ Instalación y Configuración Local
+##  Instalación y Configuración Local
 
 **1. Clonar el repositorio**
 ```bash
@@ -59,8 +59,6 @@ streamlit run app.py
 
 ![Vista Previa](dashboard_preview.png)
 
-## 🤝 Contribuciones
-¡Las contribuciones, problemas y peticiones son bienvenidos! Siéntete libre de revisar la [página de issues](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues).
 
 ## 📝 Licencia
 Este proyecto está bajo la licencia MIT.
