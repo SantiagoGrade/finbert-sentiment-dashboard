@@ -54,11 +54,6 @@ streamlit run app.py
 
 ---
 
-## 📸 Demostración
-*(Si puedes, toma una captura de pantalla de tu Dashboard cuando lo corras en localhost, guarda la imagen con el nombre `dashboard_preview.png` en esta mismca carpeta y borra este comentario de acá.)*
-
-![Vista Previa](dashboard_preview.png)
-
 
 ## 📝 Licencia
 Este proyecto está bajo la licencia MIT.
