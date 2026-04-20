@@ -1,0 +1,16 @@
+# Ignore Python virtual environments
+venv/
+env/
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore Streamlit caching & settings
+.streamlit/
+
+# OS generated files
+.DS_Store
+Thumbs.db
